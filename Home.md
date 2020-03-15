@@ -1,1 +1,1 @@
-(https://www.youtube.com/watch?v=IQZENja77cE)[youtube]
+[8x8 led joystick lodun verkefnid](https://www.youtube.com/watch?v=IQZENja77cE)
